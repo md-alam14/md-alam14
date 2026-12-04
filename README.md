@@ -1,9 +1,9 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:1D4ED8,100:00F5D4&height=210&section=header&text=Md%20Nafish%20Alam&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Senior%20Backend%20%26%20AI%2FLLM%20Software%20Engineer%20%7C%204%2B%20YoE&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Md Nafish Alam Banner" />
-</div>
+<p align="center">
+  <img src="./assets/hero_banner.svg" width="100%" alt="Md Nafish Alam — Senior Backend & AI/LLM Software Engineer" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=720&lines=Architecting+Production+RAG%2C+Hybrid+Search+%26+Semantic+Caches;Building+High-Throughput+FastAPI%2C+NestJS+%26+Distributed+Backends;Scaling+Vector+DBs+(Weaviate+%C2%B7+pgvector+%C2%B7+Milvus)+%26+PyTorch;4%2B+YOE+%C2%B7+-30%25+API+Latency+%C2%B7+%2B40%25+Throughput+%C2%B7+-15%25+Payment+Errors" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=780&lines=Production+RAG%2C+Hybrid+Search+%26+Semantic+Caching;High-Throughput+FastAPI%2C+NestJS+%26+Microservices;Vector+DBs+(Weaviate+%C2%B7+pgvector+%C2%B7+Milvus)+%26+PyTorch;4%2B+YOE+%C2%B7+-30%25+Latency+%C2%B7+%2B40%25+Throughput+%C2%B7+-15%25+Errors" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ---
 
-### 🧠 About My Engineering Focus
+### 🧠 Engineering Focus
 
 ```yaml
 role: Senior Backend & AI/LLM Software Engineer
@@ -49,17 +49,16 @@ currently_building:
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
         <img src="https://img.shields.io/badge/Weaviate-00A98F?style=flat-square"/>
-        <img src="https://img.shields.io/badge/LlamaIndex-111827?style=flat-square"/>
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>📚 <a href="https://github.com/md-alam14/python-dsa-learning">Python, 111 LeetCode &amp; AI Backend Mastery</a></h4>
-      <p>Complete 12-module engineering playbook: CPython internals, 111 line-by-line DSA solutions, System Design (HLD/LLD), SQL workbook, and production AI/LLM patterns.</p>
+      <p>Complete 12-module playbook: CPython internals, 111 line-by-line DSA solutions, System Design (HLD/LLD), SQL workbook, and production AI/LLM patterns.</p>
       <p>
         <img src="https://img.shields.io/badge/111_LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black"/>
         <img src="https://img.shields.io/badge/System_Design-1D4ED8?style=flat-square"/>
-        <img src="https://img.shields.io/badge/RAG_%26_vLLM-7C3AED?style=flat-square"/>
-        <img src="https://img.shields.io/badge/85_Tests_Passing-10B981?style=flat-square"/>
+        <img src="https://img.shields.io/badge/AI_%26_RAG-7C3AED?style=flat-square"/>
+        <img src="https://img.shields.io/badge/85_Tests-10B981?style=flat-square"/>
       </p>
     </td>
   </tr>
@@ -92,7 +91,7 @@ currently_building:
 ### ⚡ Core Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nestjs,nodejs,express,pytorch,postgres,mysql,mongodb,dynamodb,redis,prisma,react,nextjs,tailwind,docker,aws,git,github,jest,postman&perline=12&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nestjs,nodejs,express,pytorch,postgres,mysql,mongodb,dynamodb,redis,prisma,react,nextjs,tailwind,docker,aws,linux,git,github,jest,postman&perline=12&theme=dark" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
@@ -113,14 +112,20 @@ currently_building:
 ### 📊 Live GitHub Telemetry
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=md-alam14&theme=tokyonight" height="175" alt="GitHub Profile Summary" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=md-alam14&theme=tokyonight" height="175" alt="Repos Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=md-alam14&theme=tokyonight" width="88%" alt="GitHub Profile Summary" />
 </p>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="40%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=md-alam14&theme=tokyonight" height="185" alt="Repos Per Language" />
+    </td>
+    <td align="center" width="60%">
+      <img src="https://streak-stats.demolab.com?user=md-alam14&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=3B82F6&currStreakLabel=00F5D4" height="185" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=md-alam14&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=3B82F6&currStreakLabel=00F5D4" alt="GitHub Streak" />
+  <img src="./assets/footer_wave.svg" width="100%" alt="Footer Wave" />
 </p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:1D4ED8,100:00F5D4&height=110&section=footer" width="100%" alt="Footer Wave" />
-</div>
