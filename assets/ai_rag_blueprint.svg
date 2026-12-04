@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="nodeCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2937"/>
+      <stop offset="100%" stop-color="#0D1F2D"/>
+    </linearGradient>
+    <linearGradient id="nodePurple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#13162D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="896" height="306" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.8"/>
+
+  <!-- Subtle Grid Dots -->
+  <circle cx="840" cy="36" r="2" fill="#00F5D4" opacity="0.45"/>
+  <circle cx="855" cy="36" r="2" fill="#3B82F6" opacity="0.45"/>
+  <circle cx="870" cy="36" r="2" fill="#A855F7" opacity="0.45"/>
+
+  <!-- Title Bar -->
+  <text x="28" y="38" fill="#00F5D4" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">AI BACKEND &amp; DISTRIBUTED SYSTEMS BLUEPRINT</text>
+  <text x="28" y="58" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5">Production RAG · Semantic Caching · Hybrid Search · High-Throughput Microservices</text>
+  <line x1="28" y1="72" x2="872" y2="72" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Pipeline Row -->
+  <!-- Step 1 -->
+  <rect x="28" y="92" width="150" height="86" rx="10" fill="url(#nodeCyan)" stroke="#00F5D4" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="103" y="117" text-anchor="middle" fill="#00F5D4" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700">1. API GATEWAY</text>
+  <text x="103" y="137" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">FastAPI / NestJS</text>
+  <text x="103" y="155" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">JWT · RPM/TPM Limit</text>
+  <text x="103" y="169" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">SpiceDB ReBAC</text>
+
+  <!-- Arrow 1 -->
+  <line x1="178" y1="135" x2="202" y2="135" stroke="#38BDF8" stroke-width="1.8"/>
+  <polygon points="202,131 210,135 202,139" fill="#38BDF8"/>
+
+  <!-- Step 2 -->
+  <rect x="210" y="92" width="160" height="86" rx="10" fill="url(#nodeCyan)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="290" y="117" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700">2. EMBEDDINGS</text>
+  <text x="290" y="137" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">PyTorch + HF E5-Large</text>
+  <text x="290" y="155" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Mean Pool + L2 Norm</text>
+  <text x="290" y="169" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Semantic Cache (0.90)</text>
+
+  <!-- Arrow 2 -->
+  <line x1="370" y1="135" x2="394" y2="135" stroke="#818CF8" stroke-width="1.8"/>
+  <polygon points="394,131 402,135 394,139" fill="#818CF8"/>
+
+  <!-- Step 3 -->
+  <rect x="402" y="92" width="165" height="86" rx="10" fill="url(#nodePurple)" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="484" y="117" text-anchor="middle" fill="#A5B4FC" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700">3. HYBRID RAG</text>
+  <text x="484" y="137" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">Weaviate / pgvector</text>
+  <text x="484" y="155" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Dense + BM25 + RRF</text>
+  <text x="484" y="169" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Milvus · LlamaIndex</text>
+
+  <!-- Arrow 3 -->
+  <line x1="567" y1="135" x2="591" y2="135" stroke="#C084FC" stroke-width="1.8"/>
+  <polygon points="591,131 599,135 591,139" fill="#C084FC"/>
+
+  <!-- Step 4 -->
+  <rect x="599" y="92" width="142" height="86" rx="10" fill="url(#nodePurple)" stroke="#C084FC" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="670" y="117" text-anchor="middle" fill="#E879F9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700">4. LLM &amp; TOOLS</text>
+  <text x="670" y="137" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">Azure OpenAI / vLLM</text>
+  <text x="670" y="155" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Grounded Prompts</text>
+  <text x="670" y="169" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Guardrails + SSE</text>
+
+  <!-- Arrow 4 -->
+  <line x1="741" y1="135" x2="765" y2="135" stroke="#34D399" stroke-width="1.8"/>
+  <polygon points="765,131 773,135 765,139" fill="#34D399"/>
+
+  <!-- Step 5 -->
+  <rect x="773" y="92" width="99" height="86" rx="10" fill="#0B2522" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="822" y="117" text-anchor="middle" fill="#34D399" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700">5. DATA</text>
+  <text x="822" y="137" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5">PostgreSQL</text>
+  <text x="822" y="153" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">DynamoDB</text>
+  <text x="822" y="169" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Redis · STORJ</text>
+
+  <!-- Bottom Metrics Bar -->
+  <rect x="28" y="202" width="198" height="82" rx="10" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="127" y="232" text-anchor="middle" fill="#00F5D4" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22" font-weight="800">4+ Years</text>
+  <text x="127" y="254" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">Production Engineering</text>
+  <text x="127" y="270" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Python · TS · NestJS · FastAPI</text>
+
+  <rect x="242" y="202" width="198" height="82" rx="10" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="341" y="232" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22" font-weight="800">-30% Latency</text>
+  <text x="341" y="254" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">PostgreSQL + Prisma Tuning</text>
+  <text x="341" y="270" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Composite B-Tree · +25% Engagement</text>
+
+  <rect x="456" y="202" width="198" height="82" rx="10" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="555" y="232" text-anchor="middle" fill="#A855F7" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22" font-weight="800">+40% Throughput</text>
+  <text x="555" y="254" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">Distributed Storage &amp; Cache</text>
+  <text x="555" y="270" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">STORJ · SpiceDB · Docker CI/CD</text>
+
+  <rect x="670" y="202" width="202" height="82" rx="10" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="771" y="232" text-anchor="middle" fill="#34D399" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22" font-weight="800">-15% Errors</text>
+  <text x="771" y="254" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">Idempotent Payments &amp; Live</text>
+  <text x="771" y="270" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">Razorpay HMAC · WebRTC Ant Media</text>
+</svg>
